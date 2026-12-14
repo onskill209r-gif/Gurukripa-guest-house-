@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guru Kirpa Guest House | Near Golden Temple, Chowk Prag Dass, Amritsar</title>
+  <meta name="description" content="Guru Kirpa Guest House (4.4 ★, 782 Google Reviews) at Chowk Prag Dass, near Golden Temple, Amritsar, PB. Book AC rooms & family suites directly on WhatsApp: 099144 17600." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Premium Typography: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Custom Royal Amritsar Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0F131A',
+            charcoal: '#171C26',
+            ivory: '#FAF8F4',
+            alabaster: '#F2EDE4',
+            saffron: {
+              DEFAULT: '#D49A2A',
+              light: '#F0CB75',
+              dark: '#A47114',
+            },
+            crimson: '#7A1C1C',
+            ink: '#1C1F26',
+            slateMuted: '#5D6472',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Motion Design & Smooth Animation Styles -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: #FAF8F4;
+      color: #1C1F26;
+      overflow-x: hidden;
+    }
+
+    /* Top Reading / Scroll Progress Bar */
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #D49A2A, #F0CB75, #D49A2A);
+      z-index: 9999;
+      transition: width 0.1s linear;
+    }
+
+    /* Live Status Pulsing Dot */
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.35); }
+    }
+    .pulse-dot {
+      animation: pulseGlow 1.8s infinite ease-in-out;
+    }
+
+    /* Subtle Ken Burns Motion for Hero Background */
+    @keyframes kenBurns {
+      0% { transform: scale(1.0); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1.0); }
+    }
+    .hero-motion {
+      animation: kenBurns 22s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    /* Floating Gentle Motion for Badges */
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .float-soft {
+      animation: floatSoft 4s ease-in-out infinite;
+    }
+
+    /* 6-Page Smooth SPA Transition */
+    .page-section {
+      display: none;
+    }
+    .page-section.active {
+      display: block;
+      animation: pageSlideIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes pageSlideIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* GPU-Accelerated Scroll-Reveal Motion System */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.95);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.visible,
+    .reveal-left.visible,
+    .reveal-right.visible,
+    .reveal-scale.visible {
+      opacity: 1;
+      transform: translate(0, 0) scale(1);
+    }
+    .delay-100 { transition-delay: 0.1s; }
+    .delay-200 { transition-delay: 0.2s; }
+    .delay-300 { transition-delay: 0.3s; }
+    .delay-400 { transition-delay: 0.4s; }
+
+    /* Desktop Nav Hover Underline */
+    .nav-item {
+      position: relative;
+    }
+    .nav-item::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #D49A2A, #F0CB75);
+      transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-item:hover::after,
+    .nav-item.active::after {
+      width: 100%;
+    }
+
+    /* Animated Progress Bars for Reviews */
+    .rating-bar-fill {
+      width: 0%;
+      transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* FAQ Accordion */
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.35s ease, opacity 0.35s ease;
+    }
+    .faq-card.open .faq-body {
+      max-height: 240px;
+      opacity: 1;
+    }
+    .faq-card.open .faq-plus {
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased pb-20 md:pb-0 selection:bg-saffron/25 selection:text-obsidian">
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scrollProgress"></div>
+
+  <!-- ==================== TOP TRUST & CONTACT STRIP ==================== -->
+  <div class="bg-obsidian text-[#EFE7D8] text-xs py-2.5 px-4 border-b border-saffron/20">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center md:justify-between gap-x-6 gap-y-1.5">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="pulse-dot inline-block w-2 h-2 rounded-full bg-[#25D366] shadow-[0_0_8px_#25D366]"></span>
+        <span>4.4 ★ Rated Hotel • 782 Google Reviews</span>
+      </div>
+      <div class="hidden lg:flex items-center gap-2 text-[#EFE7D8]/80">
+        <span>📍 Chowk Prag Dass, Near Golden Temple, Amritsar, PB</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919914417600" class="text-saffron-light font-semibold hover:text-white transition-colors">
+          📞 099144 17600
+        </a>
+        <a href="https://wa.me/919914417600" target="_blank" class="hidden sm:inline-flex items-center gap-1 text-[#25D366] font-semibold hover:underline">
+          💬 WhatsApp Desk
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY GLASSMORPHIC NAVBAR (6 PAGES) ==================== -->
+  <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-saffron/20 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-obsidian via-charcoal to-saffron-dark border border-saffron/40 text-saffron-light flex items-center justify-center font-serif text-xl font-bold shadow-md group-hover:scale-105 transition-transform">
+          GK
+        </div>
+        <div>
+          <span class="block font-serif text-xl sm:text-2xl font-bold leading-none text-obsidian tracking-tight">Guru Kirpa</span>
+          <span class="block text-[10px] uppercase tracking-[0.2em] text-saffron-dark font-bold mt-1">Guest House • Amritsar</span>
+        </div>
+      </button>
+
+      <!-- Desktop 6-Page Navigation -->
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Main Navigation">
+        <button data-nav="home" onclick="navigateTo('home')" class="nav-item active text-sm font-semibold text-saffron-dark transition-colors">Home</button>
+        <button data-nav="rooms" onclick="navigateTo('rooms')" class="nav-item text-sm font-medium text-ink hover:text-saffron-dark transition-colors">Rooms</button>
+        <button data-nav="gallery" onclick="navigateTo('gallery')" class="nav-item text-sm font-medium text-ink hover:text-saffron-dark transition-colors">Gallery & Amenities</button>
+        <button data-nav="location" onclick="navigateTo('location')" class="nav-item text-sm font-medium text-ink hover:text-saffron-dark transition-colors">Location & Darshan</button>
+        <button data-nav="reviews" onclick="navigateTo('reviews')" class="nav-item text-sm font-medium text-ink hover:text-saffron-dark transition-colors">Reviews (4.4★)</button>
+        <button data-nav="book" onclick="navigateTo('book')" class="bg-gradient-to-r from-saffron to-saffron-dark text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg shadow-saffron/25 hover:-translate-y-0.5 transition-all">
+          Book Now
+        </button>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-alabaster text-obsidian hover:bg-saffron/20 transition-colors" aria-label="Open Navigation Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== FULLSCREEN MOBILE DRAWER ==================== -->
+  <div id="mobileMenu" class="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-xl flex flex-col items-center justify-center gap-5 opacity-0 pointer-events-none transition-opacity duration-300">
+    <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 w-12 h-12 rounded-full border border-saffron/40 text-saffron-light text-2xl flex items-center justify-center hover:bg-white/10" aria-label="Close Menu">
+      &times;
+    </button>
+    <span class="text-xs uppercase tracking-[0.25em] text-saffron-light mb-1">Guru Kirpa Guest House</span>
+    <button data-mnav="home" onclick="mobileNav('home')" class="font-serif text-3xl text-saffron-light font-semibold">Home</button>
+    <button data-mnav="rooms" onclick="mobileNav('rooms')" class="font-serif text-3xl text-ivory hover:text-saffron-light transition-colors">Rooms & Tariff</button>
+    <button data-mnav="gallery" onclick="mobileNav('gallery')" class="font-serif text-3xl text-ivory hover:text-saffron-light transition-colors">Gallery & Amenities</button>
+    <button data-mnav="location" onclick="mobileNav('location')" class="font-serif text-3xl text-ivory hover:text-saffron-light transition-colors">Location & Darshan</button>
+    <button data-mnav="reviews" onclick="mobileNav('reviews')" class="font-serif text-3xl text-ivory hover:text-saffron-light transition-colors">Guest Reviews (4.4★)</button>
+    <button data-mnav="book" onclick="mobileNav('book')" class="mt-3 bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold px-8 py-3.5 rounded-full shadow-xl">
+      💬 Book Room on WhatsApp
+    </button>
+    <a href="tel:+919914417600" class="mt-1 text-sm text-ivory/75">📞 099144 17600</a>
+  </div>
+
+  <!-- ======================================================================
+       PAGE 1: HOME
+  ====================================================================== -->
+  <main id="page-home" class="page-section active">
+    <!-- 1.1 Cinematic Motion Hero -->
+    <section class="relative min-h-[88vh] flex items-center bg-obsidian text-white overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=1600&q=80"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1583821017783-4333717df070?auto=format&fit=crop&w=1600&q=80';"
+        alt="Sri Harmandir Sahib Golden Temple Amritsar Near Guru Kirpa Guest House"
+        class="hero-motion absolute inset-0 w-full h-full object-cover opacity-55"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian/92 via-obsidian/65 to-obsidian/30"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/45"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-20 md:py-28 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8">
+          <div class="reveal inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-saffron-light/40 text-saffron-light text-xs font-semibold uppercase tracking-[0.16em] px-4 py-2 rounded-full mb-6">
+            <span class="text-saffron-light">★★★★☆</span>
+            <span>4.4 Rated • 782 Google Reviews</span>
+          </div>
+
+          <h1 class="reveal delay-100 font-serif text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.06] text-ivory mb-5">
+            Peaceful Hospitality Steps From the <span class="text-saffron-light italic font-semibold">Golden Temple</span>
+          </h1>
+
+          <p class="reveal delay-200 text-base sm:text-lg text-ivory/85 leading-relaxed mb-8 max-w-2xl">
+            Welcome to <strong>Guru Kirpa Guest House</strong> at Chowk Prag Dass, Amritsar. Trusted by 782+ families and devotees for spotless AC rooms, warm Punjabi care, and effortless walking access to Sri Harmandir Sahib.
+          </p>
+
+          <div class="reveal delay-300 flex flex-wrap gap-4">
+            <button onclick="navigateTo('book')" class="bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold px-7 py-3.5 rounded-full shadow-xl shadow-saffron/30 hover:-translate-y-0.5 transition-all">
+              Book Direct on WhatsApp →
+            </button>
+            <button onclick="navigateTo('rooms')" class="bg-white/10 backdrop-blur-md border border-white/35 text-white font-semibold px-7 py-3.5 rounded-full hover:bg-white hover:text-obsidian transition-all">
+              Explore Rooms & Tariff
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating Google Trust Card (Desktop) -->
+        <div class="hidden lg:block lg:col-span-4 reveal-right delay-200">
+          <div class="float-soft bg-charcoal/85 backdrop-blur-xl border border-saffron/35 rounded-3xl p-6 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-saffron-light">Google Verified Rating</span>
+              <span class="bg-[#25D366]/20 text-[#25D366] text-[11px] font-bold px-2.5 py-1 rounded-full">Top Rated</span>
+            </div>
+            <div class="flex items-baseline gap-3 mb-2">
+              <span class="font-serif text-5xl font-bold text-white">4.4</span>
+              <div>
+                <div class="text-saffron-light text-lg leading-none">★★★★☆</div>
+                <span class="text-xs text-ivory/70">Based on 782 Google Reviews</span>
+              </div>
+            </div>
+            <p class="text-xs text-ivory/80 leading-relaxed mt-3 border-t border-white/10 pt-3">
+              "Clean rooms, polite staff, and unbeatable location at Chowk Prag Dass right near Sri Harmandir Sahib."
+            </p>
+            <button onclick="navigateTo('reviews')" class="mt-4 w-full bg-white/10 hover:bg-saffron text-saffron-light hover:text-obsidian text-xs font-bold py-2.5 rounded-xl transition-colors">
+              Read Guest Reviews →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.2 Floating Quick-Booking Bar -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 -mt-12 relative z-20">
+      <form onsubmit="carryQuickBooking(event)" class="reveal bg-white rounded-2xl shadow-2xl shadow-obsidian/15 border border-saffron/25 p-5 sm:p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+        <div>
+          <label for="qbCheckIn" class="block text-[11px] font-bold uppercase tracking-wider text-saffron-dark mb-1.5">Check-in Date</label>
+          <input type="date" id="qbCheckIn" required class="w-full px-3.5 py-2.5 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron" />
+        </div>
+        <div>
+          <label for="qbCheckOut" class="block text-[11px] font-bold uppercase tracking-wider text-saffron-dark mb-1.5">Check-out Date</label>
+          <input type="date" id="qbCheckOut" required class="w-full px-3.5 py-2.5 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron" />
+        </div>
+        <div>
+          <label for="qbGuests" class="block text-[11px] font-bold uppercase tracking-wider text-saffron-dark mb-1.5">Guests</label>
+          <select id="qbGuests" class="w-full px-3.5 py-2.5 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron">
+            <option value="1 Guest">1 Guest</option>
+            <option value="2 Guests" selected>2 Guests</option>
+            <option value="3 Guests">3 Guests</option>
+            <option value="4 Guests">4 Guests</option>
+            <option value="5+ Guests (Family Group)">5+ Guests (Family)</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full bg-obsidian hover:bg-crimson text-saffron-light font-semibold py-3 px-5 rounded-xl shadow-lg transition-colors text-sm">
+          Check Availability →
+        </button>
+      </form>
+    </div>
+
+    <!-- 1.3 Animated Stats Counter Strip -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="reveal bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm text-center hover:-translate-y-1 transition-transform">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-saffron-dark">4.4 ★</div>
+          <p class="text-xs sm:text-sm text-slateMuted font-medium mt-1">Google Guest Rating</p>
+        </div>
+        <div class="reveal delay-100 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm text-center hover:-translate-y-1 transition-transform">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-obsidian"><span class="counter" data-target="782">0</span>+</div>
+          <p class="text-xs sm:text-sm text-slateMuted font-medium mt-1">Verified Google Reviews</p>
+        </div>
+        <div class="reveal delay-200 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm text-center hover:-translate-y-1 transition-transform">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-obsidian">3–5 Min</div>
+          <p class="text-xs sm:text-sm text-slateMuted font-medium mt-1">Walk to Golden Temple</p>
+        </div>
+        <div class="reveal delay-300 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm text-center hover:-translate-y-1 transition-transform">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-saffron-dark">24 × 7</div>
+          <p class="text-xs sm:text-sm text-slateMuted font-medium mt-1">Front Desk & WhatsApp</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.4 Featured Rooms Preview -->
+    <section class="py-14 md:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">Comfort & Hygiene</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-obsidian">Handcrafted Rooms for Every Pilgrim</h2>
+          </div>
+          <button onclick="navigateTo('rooms')" class="self-start md:self-auto text-sm font-semibold text-saffron-dark hover:text-crimson transition-colors">
+            Explore All 4 Room Types →
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Featured Room 1 -->
+          <div class="reveal bg-white rounded-3xl overflow-hidden border border-saffron/20 shadow-lg group flex flex-col hover:-translate-y-2 transition-all duration-300">
+            <div class="relative h-60 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Deluxe+AC+Room';"
+                alt="Deluxe AC Room at Guru Kirpa Guest House"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute bottom-3 right-3 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold text-sm px-4 py-1.5 rounded-full">
+                ₹1,299 / night
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="font-serif text-2xl font-bold text-obsidian mb-2">Deluxe AC Room</h3>
+              <p class="text-sm text-slateMuted mb-5">Spotless air-conditioned room with cozy queen bedding, crisp linens, and 24x7 hot water—ideal for couples & solo travellers.</p>
+              <button onclick="selectRoomAndBook('Deluxe AC Room')" class="mt-auto w-full bg-alabaster hover:bg-saffron hover:text-white text-obsidian font-semibold py-3 rounded-xl transition-colors text-sm">
+                Book on WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <!-- Featured Room 2 -->
+          <div class="reveal delay-100 bg-white rounded-3xl overflow-hidden border border-saffron/35 shadow-xl group flex flex-col hover:-translate-y-2 transition-all duration-300">
+            <div class="relative h-60 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Super+Deluxe+Room';"
+                alt="Super Deluxe Room at Guru Kirpa Guest House"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 bg-crimson text-saffron-light text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                Most Booked
+              </span>
+              <span class="absolute bottom-3 right-3 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold text-sm px-4 py-1.5 rounded-full">
+                ₹1,799 / night
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="font-serif text-2xl font-bold text-obsidian mb-2">Super Deluxe Heritage</h3>
+              <p class="text-sm text-slateMuted mb-5">Spacious king-bed accommodation with modern interiors, LED TV, high-speed Wi-Fi, and quick room service.</p>
+              <button onclick="selectRoomAndBook('Super Deluxe Heritage')" class="mt-auto w-full bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold py-3 rounded-xl shadow-md shadow-saffron/25 hover:opacity-95 transition-opacity text-sm">
+                Book on WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <!-- Featured Room 3 -->
+          <div class="reveal delay-200 bg-white rounded-3xl overflow-hidden border border-saffron/20 shadow-lg group flex flex-col hover:-translate-y-2 transition-all duration-300">
+            <div class="relative h-60 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Family+Quad+Suite';"
+                alt="Family Quad Suite at Guru Kirpa Guest House"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute bottom-3 right-3 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold text-sm px-4 py-1.5 rounded-full">
+                ₹2,499 / night
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="font-serif text-2xl font-bold text-obsidian mb-2">Family Quad Suite</h3>
+              <p class="text-sm text-slateMuted mb-5">Two plush double beds with generous family space, attached modern bathroom, and peaceful rest after darshan.</p>
+              <button onclick="selectRoomAndBook('Family Quad Suite')" class="mt-auto w-full bg-alabaster hover:bg-saffron hover:text-white text-obsidian font-semibold py-3 rounded-xl transition-colors text-sm">
+                Book on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.5 Cinematic Split Showcase: Unbeatable Chowk Prag Dass Location -->
+    <section class="py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="reveal-scale bg-obsidian text-ivory rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-2xl border border-saffron/25">
+          <div class="relative min-h-[320px] lg:min-h-[460px]">
+            <img
+              src="https://images.unsplash.com/photo-1583821017783-4333717df070?auto=format&fit=crop&w=1200&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/0F131A/F0CB75?text=Golden+Temple+Amritsar';"
+              alt="Sri Harmandir Sahib Morning View"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 bg-obsidian/80 backdrop-blur-md border border-saffron-light/40 px-4 py-2 rounded-full text-xs font-semibold text-saffron-light">
+              📍 Chowk Prag Dass • Walking Distance
+            </div>
+          </div>
+          <div class="p-8 sm:p-12 lg:p-14 flex flex-col justify-center">
+            <span class="inline-block self-start text-saffron-light bg-saffron/15 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full mb-4">Heart of Holy Amritsar</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-saffron-light mb-4 leading-tight">Walk to Amrit Vela Darshan in Minutes</h2>
+            <p class="text-ivory/80 text-sm sm:text-base leading-relaxed mb-6">
+              Staying at <strong>Chowk Prag Dass</strong> means no auto-rickshaw stress or long traffic delays. Step outside Guru Kirpa Guest House and walk peacefully to Sri Harmandir Sahib, Jallianwala Bagh, and Amritsar's iconic food lanes.
+            </p>
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="bg-white/5 border border-saffron/20 rounded-xl p-4">
+                <span class="text-saffron-light font-serif text-xl font-bold block">3–5 Mins</span>
+                <span class="text-xs text-ivory/70">Golden Temple Gate</span>
+              </div>
+              <div class="bg-white/5 border border-saffron/20 rounded-xl p-4">
+                <span class="text-saffron-light font-serif text-xl font-bold block">5 Mins</span>
+                <span class="text-xs text-ivory/70">Jallianwala Bagh</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <button onclick="navigateTo('location')" class="bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:-translate-y-0.5 transition-all text-sm">
+                View Map & Walking Guide →
+              </button>
+              <a href="tel:+919914417600" class="border border-saffron-light/40 text-saffron-light hover:bg-saffron-light hover:text-obsidian font-semibold px-6 py-3 rounded-full transition-colors text-sm">
+                📞 Call 099144 17600
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.6 Bottom Booking CTA -->
+    <section class="py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="reveal bg-gradient-to-r from-obsidian via-charcoal to-crimson text-ivory rounded-3xl p-8 sm:p-12 text-center shadow-2xl border border-saffron/30">
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-saffron-light mb-4">Book Directly & Save Commission</h2>
+          <p class="text-ivory/80 text-sm sm:text-base max-w-xl mx-auto mb-8">
+            Get the best direct room rate at Guru Kirpa Guest House with instant WhatsApp confirmation and 24x7 guest support.
+          </p>
+          <div class="flex flex-wrap justify-center gap-4">
+            <button onclick="navigateTo('book')" class="bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold px-8 py-3.5 rounded-full shadow-lg hover:-translate-y-0.5 transition-all">
+              💬 Book Room on WhatsApp
+            </button>
+            <button onclick="navigateTo('reviews')" class="bg-white/10 border border-white/30 text-white font-semibold px-8 py-3.5 rounded-full hover:bg-white hover:text-obsidian transition-all">
+              ★ See 782 Reviews
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       PAGE 2: ROOMS & SUITES
+  ====================================================================== -->
+  <section id="page-rooms" class="page-section">
+    <!-- Banner -->
+    <div class="relative h-64 sm:h-80 flex items-center justify-center bg-obsidian text-white overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80"
+        onerror="this.onerror=null;this.src='https://placehold.co/1600x600/0F131A/F0CB75?text=Guru+Kirpa+Rooms';"
+        alt="Guru Kirpa Guest House Rooms"
+        class="absolute inset-0 w-full h-full object-cover opacity-45"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/50 to-obsidian/60"></div>
+      <div class="relative z-10 text-center px-4">
+        <span class="inline-block text-saffron-light bg-saffron/20 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">Clean • Air-Conditioned • Peaceful</span>
+        <h1 class="font-serif text-4xl sm:text-6xl font-bold text-ivory">Rooms & Suites</h1>
+        <p class="text-ivory/80 text-sm sm:text-base mt-2 max-w-lg mx-auto">Choose your ideal room at Chowk Prag Dass and confirm directly on WhatsApp.</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+      <!-- Interactive Filter Tabs -->
+      <div class="reveal flex flex-wrap justify-center gap-2.5 mb-10">
+        <button onclick="filterRooms('all', this)" class="room-filter-btn bg-obsidian text-saffron-light font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow transition-all">All Rooms (4)</button>
+        <button onclick="filterRooms('couple', this)" class="room-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all">Couples & Solo</button>
+        <button onclick="filterRooms('family', this)" class="room-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all">Family Suites</button>
+        <button onclick="filterRooms('group', this)" class="room-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all">Group Stays</button>
+      </div>
+
+      <!-- 4 Room Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Room 1 -->
+        <div class="room-item reveal bg-white rounded-3xl overflow-hidden border border-saffron/20 shadow-lg flex flex-col group" data-category="couple">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Deluxe+AC+Room';" alt="Deluxe AC Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute bottom-4 right-4 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold px-4 py-1.5 rounded-full text-sm">
+              ₹1,299 <span class="text-xs font-normal text-ivory/75">/ night</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7 flex-1 flex flex-col">
+            <h3 class="font-serif text-3xl font-bold text-obsidian mb-2">Deluxe AC Room</h3>
+            <p class="text-sm text-slateMuted leading-relaxed mb-5">Well-appointed air-conditioned room with fresh sanitized bedding, attached western bathroom, and peaceful interiors for couples or solo pilgrims.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">👤 2 Guests</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🛏️ Queen Bed</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">❄️ Split AC</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">📶 Free Wi-Fi</span>
+            </div>
+            <button onclick="selectRoomAndBook('Deluxe AC Room')" class="mt-auto w-full bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold py-3.5 rounded-xl shadow-md hover:opacity-95 transition-opacity">
+              Select & Book Room →
+            </button>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="room-item reveal delay-100 bg-white rounded-3xl overflow-hidden border border-saffron/35 shadow-xl flex flex-col group" data-category="couple family">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Super+Deluxe';" alt="Super Deluxe Heritage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <span class="absolute top-4 left-4 bg-crimson text-saffron-light text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow">Guest Favourite</span>
+            <div class="absolute bottom-4 right-4 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold px-4 py-1.5 rounded-full text-sm">
+              ₹1,799 <span class="text-xs font-normal text-ivory/75">/ night</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7 flex-1 flex flex-col">
+            <h3 class="font-serif text-3xl font-bold text-obsidian mb-2">Super Deluxe Heritage</h3>
+            <p class="text-sm text-slateMuted leading-relaxed mb-5">Upgraded spacious room with plush king bed, ambient warm lighting, Smart LED TV, electric kettle, and quick room service.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">👤 2–3 Guests</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🛏️ King Bed</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">📺 Smart TV</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">☕ Tea Kettle</span>
+            </div>
+            <button onclick="selectRoomAndBook('Super Deluxe Heritage')" class="mt-auto w-full bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold py-3.5 rounded-xl shadow-md hover:opacity-95 transition-opacity">
+              Select & Book Room →
+            </button>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-item reveal bg-white rounded-3xl overflow-hidden border border-saffron/20 shadow-lg flex flex-col group" data-category="family">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Family+Quad+Suite';" alt="Family Quad Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute bottom-4 right-4 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold px-4 py-1.5 rounded-full text-sm">
+              ₹2,499 <span class="text-xs font-normal text-ivory/75">/ night</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7 flex-1 flex flex-col">
+            <h3 class="font-serif text-3xl font-bold text-obsidian mb-2">Family Quad Suite</h3>
+            <p class="text-sm text-slateMuted leading-relaxed mb-5">Designed for families visiting Sri Harmandir Sahib together—featuring two comfortable double beds, seating area, and 24x7 hot water.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">👨‍👩‍👧‍👦 4 Guests</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🛏️ 2 Double Beds</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">❄️ Dual Cooling</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🚿 24x7 Geyser</span>
+            </div>
+            <button onclick="selectRoomAndBook('Family Quad Suite')" class="mt-auto w-full bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold py-3.5 rounded-xl shadow-md hover:opacity-95 transition-opacity">
+              Select & Book Room →
+            </button>
+          </div>
+        </div>
+
+        <!-- Room 4 -->
+        <div class="room-item reveal delay-100 bg-white rounded-3xl overflow-hidden border border-saffron/20 shadow-lg flex flex-col group" data-category="family group">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/171C26/F0CB75?text=Royal+Group+Suite';" alt="Royal Family & Group Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <span class="absolute top-4 left-4 bg-saffron text-obsidian text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow">Best for Groups</span>
+            <div class="absolute bottom-4 right-4 bg-obsidian/90 backdrop-blur-sm text-saffron-light font-bold px-4 py-1.5 rounded-full text-sm">
+              ₹3,199 <span class="text-xs font-normal text-ivory/75">/ night</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7 flex-1 flex flex-col">
+            <h3 class="font-serif text-3xl font-bold text-obsidian mb-2">Royal Family & Group Suite</h3>
+            <p class="text-sm text-slateMuted leading-relaxed mb-5">Our largest suite accommodating up to 6 guests comfortably with extra mattresses, lounge seating, luggage storage, and priority travel desk support.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">👨‍👩‍👧‍👦 5–6 Guests</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🛋️ Lounge Space</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🧳 Luggage Care</span>
+              <span class="bg-alabaster text-ink text-xs font-semibold px-3 py-1 rounded-lg">🚕 Cab Desk</span>
+            </div>
+            <button onclick="selectRoomAndBook('Royal Family & Group Suite')" class="mt-auto w-full bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold py-3.5 rounded-xl shadow-md hover:opacity-95 transition-opacity">
+              Select & Book Room →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Included Benefits -->
+      <div class="reveal mt-14 bg-obsidian text-ivory rounded-3xl p-7 sm:p-9 border border-saffron/25">
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-saffron-light text-center mb-6">Complimentary With Every Room</h3>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center text-xs sm:text-sm">
+          <div class="bg-white/5 p-4 rounded-xl border border-white/10">📶 High-Speed Wi-Fi</div>
+          <div class="bg-white/5 p-4 rounded-xl border border-white/10">🚿 24x7 Hot Water</div>
+          <div class="bg-white/5 p-4 rounded-xl border border-white/10">🧼 Daily Sanitization</div>
+          <div class="bg-white/5 p-4 rounded-xl border border-white/10">🧳 Safe Luggage Desk</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PAGE 3: GALLERY & AMENITIES
+  ====================================================================== -->
+  <section id="page-gallery" class="page-section">
+    <div class="bg-obsidian text-white py-14 md:py-20 px-4 text-center border-b border-saffron/25">
+      <div class="max-w-3xl mx-auto">
+        <span class="inline-block text-saffron-light bg-saffron/20 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-4">Visual Showcase</span>
+        <h1 class="reveal font-serif text-4xl sm:text-6xl font-bold text-saffron-light mb-4">Photo Gallery & Amenities</h1>
+        <p class="reveal delay-100 text-ivory/80 text-sm sm:text-base max-w-xl mx-auto">
+          Take a closer look at our comfortable rooms, welcoming interiors, and the spiritual beauty of Amritsar right outside our doorstep. Tap any photo to enlarge.
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+      <!-- Gallery Filter Buttons -->
+      <div class="reveal flex flex-wrap justify-center gap-2.5 mb-10">
+        <button onclick="filterGallery('all', this)" class="gal-filter-btn bg-obsidian text-saffron-light font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow">All Photos</button>
+        <button onclick="filterGallery('rooms', this)" class="gal-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full">Rooms & Interiors</button>
+        <button onclick="filterGallery('temple', this)" class="gal-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full">Golden Temple Nearby</button>
+        <button onclick="filterGallery('hospitality', this)" class="gal-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full">Hospitality & Dining</button>
+      </div>
+
+      <!-- 6-Photo Lightbox Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        <div class="gal-item reveal relative rounded-2xl overflow-hidden h-72 shadow-xl cursor-pointer group" data-gcat="temple" onclick="openLightbox('https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=1400&q=80', 'Sri Harmandir Sahib — Minutes From Guru Kirpa Guest House')">
+          <img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F131A/F0CB75?text=Golden+Temple';" alt="Golden Temple Night" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent text-white">
+            <span class="text-saffron-light text-[11px] font-bold uppercase tracking-widest">Walking Distance</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">Golden Temple Night Darshan</h3>
+          </div>
+        </div>
+
+        <div class="gal-item reveal delay-100 relative rounded-2xl overflow-hidden h-72 shadow-xl cursor-pointer group" data-gcat="rooms" onclick="openLightbox('https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=80', 'Super Deluxe AC Room Interior')">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F131A/F0CB75?text=Super+Deluxe';" alt="Super Deluxe Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent text-white">
+            <span class="text-saffron-light text-[11px] font-bold uppercase tracking-widest">Rooms & Comfort</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">Super Deluxe Heritage Room</h3>
+          </div>
+        </div>
+
+        <div class="gal-item reveal delay-200 relative rounded-2xl overflow-hidden h-72 shadow-xl cursor-pointer group" data-gcat="rooms" onclick="openLightbox('https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1400&q=80', 'Spacious Family Quad Suite')">
+          <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F131A/F0CB75?text=Family+Suite';" alt="Family Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent text-white">
+            <span class="text-saffron-light text-[11px] font-bold uppercase tracking-widest">Family Friendly</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">Family Quad Suite</h3>
+          </div>
+        </div>
+
+        <div class="gal-item reveal relative rounded-2xl overflow-hidden h-72 shadow-xl cursor-pointer group" data-gcat="hospitality" onclick="openLightbox('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80', '24x7 Reception & Warm Welcome')">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F131A/F0CB75?text=Hospitality';" alt="24x7 Reception" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent text-white">
+            <span class="text-saffron-light text-[11px] font-bold uppercase tracking-widest">24x7 Front Desk</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">Warm Punjabi Welcome</h3>
+          </div>
+        </div>
+
+        <div class="gal-item reveal delay-100 relative rounded-2xl overflow-hidden h-72 shadow-xl cursor-pointer group" data-gcat="temple" onclick="openLightbox('https://images.unsplash.com/photo-1623059508779-2542c6e83753?auto=format&fit=crop&w=1400&q=80', 'Peaceful Morning Darshan at Sri Harmandir Sahib')">
+          <img src="https://images.unsplash.com/photo-1623059508779-2542c6e83753?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F131A/F0CB75?text=Morning+Darshan';" alt="Golden Temple Morning" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent text-white">
+            <span class="text-saffron-light text-[11px] font-bold uppercase tracking-widest">Amrit Vela</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">Morning Temple Serenity</h3>
+          </div>
+        </div>
+
+        <div class="gal-item reveal delay-200 relative rounded-2xl overflow-hidden h-72 shadow-xl cursor-pointer group" data-gcat="hospitality" onclick="openLightbox('https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=80', 'Authentic Amritsari Cuisine Steps Away')">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1200&q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F131A/F0CB75?text=Amritsari+Food';" alt="Amritsari Food" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent text-white">
+            <span class="text-saffron-light text-[11px] font-bold uppercase tracking-widest">Local Flavours</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">Iconic Amritsari Food Trail</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Amenities Grid -->
+      <div class="reveal text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-2">Guest Comforts</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-obsidian">Everything You Need for a Relaxing Stay</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="reveal bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 rounded-xl bg-saffron/15 text-saffron-dark flex items-center justify-center text-2xl mb-4">❄️</div>
+          <h3 class="font-serif text-xl font-bold text-obsidian mb-1.5">Air-Conditioned Rooms</h3>
+          <p class="text-sm text-slateMuted">Modern split AC units with power backup for uninterrupted comfort in all seasons.</p>
+        </div>
+        <div class="reveal delay-100 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 rounded-xl bg-saffron/15 text-saffron-dark flex items-center justify-center text-2xl mb-4">🕒</div>
+          <h3 class="font-serif text-xl font-bold text-obsidian mb-1.5">24x7 Reception & Helpdesk</h3>
+          <p class="text-sm text-slateMuted">Friendly staff available round the clock for early morning trains and late-night arrivals.</p>
+        </div>
+        <div class="reveal delay-200 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 rounded-xl bg-saffron/15 text-saffron-dark flex items-center justify-center text-2xl mb-4">📶</div>
+          <h3 class="font-serif text-xl font-bold text-obsidian mb-1.5">High-Speed Free Wi-Fi</h3>
+          <p class="text-sm text-slateMuted">Stay seamlessly connected with family and work throughout the property.</p>
+        </div>
+        <div class="reveal bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 rounded-xl bg-saffron/15 text-saffron-dark flex items-center justify-center text-2xl mb-4">🚕</div>
+          <h3 class="font-serif text-xl font-bold text-obsidian mb-1.5">Wagah Border & Airport Cabs</h3>
+          <p class="text-sm text-slateMuted">Trusted local taxi arrangements for Attari-Wagah Retreat Ceremony, airport, and station drops.</p>
+        </div>
+        <div class="reveal delay-100 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 rounded-xl bg-saffron/15 text-saffron-dark flex items-center justify-center text-2xl mb-4">👨‍👩‍👧‍👦</div>
+          <h3 class="font-serif text-xl font-bold text-obsidian mb-1.5">Safe & Family Friendly</h3>
+          <p class="text-sm text-slateMuted">CCTV-monitored corridors, respectful environment, and secure entry for families & senior citizens.</p>
+        </div>
+        <div class="reveal delay-200 bg-white p-6 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 rounded-xl bg-saffron/15 text-saffron-dark flex items-center justify-center text-2xl mb-4">🍵</div>
+          <h3 class="font-serif text-xl font-bold text-obsidian mb-1.5">In-Room Tea & Food Assist</h3>
+          <p class="text-sm text-slateMuted">Hot morning chai and pure vegetarian Amritsari dining assistance right from your room.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PAGE 4: LOCATION & DARSHAN GUIDE
+  ====================================================================== -->
+  <section id="page-location" class="page-section py-14 md:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-16">
+        <div class="reveal-left">
+          <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">Prime Amritsar Address</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold text-obsidian mb-4 leading-tight">Chowk Prag Dass — Right Near the Golden Temple</h1>
+          <p class="text-slateMuted text-sm sm:text-base leading-relaxed mb-6">
+            One of the biggest reasons <strong>782+ guests</strong> rate Guru Kirpa Guest House 4.4 ★ is our unbeatable location. Whether you are visiting for early morning Amrit Vela, evening Palki Sahib, or heritage sightseeing, everything is just a pleasant walk away.
+          </p>
+          <div class="bg-white p-6 rounded-2xl border border-saffron/25 shadow-sm space-y-3 text-sm">
+            <p><strong class="text-saffron-dark">📍 Full Address:</strong> Guru Kirpa Guest House, Chowk Prag Dass, near Golden Temple, Amritsar, PB</p>
+            <p><strong class="text-saffron-dark">📞 Phone & WhatsApp:</strong> <a href="tel:+919914417600" class="text-crimson font-bold hover:underline">099144 17600</a></p>
+            <p><strong class="text-saffron-dark">🕒 Front Desk:</strong> Open 24x7 for Check-in & Assistance</p>
+            <div class="pt-2 flex flex-wrap gap-3">
+              <a href="https://maps.google.com/?q=Guru+Kirpa+Guest+House,+Chowk+Prag+Dass,+near+Golden+Temple,+Amritsar,+PB" target="_blank" class="bg-obsidian text-saffron-light text-xs font-bold px-5 py-2.5 rounded-full hover:bg-crimson transition-colors">
+                Open in Google Maps →
+              </a>
+              <button onclick="copyAddress()" class="bg-alabaster text-obsidian text-xs font-bold px-5 py-2.5 rounded-full hover:bg-saffron/20 transition-colors">
+                📋 Copy Address
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Google Map -->
+        <div class="reveal-right">
+          <iframe
+            class="w-full h-96 rounded-3xl border border-saffron/25 shadow-xl"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Chowk+Prag+Dass,+near+Golden+Temple,+Amritsar,+Punjab&output=embed">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Nearby Landmarks (4 Photo Cards) -->
+      <div class="mb-16">
+        <div class="reveal text-center max-w-2xl mx-auto mb-10">
+          <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">Amritsar Sightseeing</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-obsidian">Explore Nearby Landmarks</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="reveal bg-white rounded-2xl overflow-hidden border border-saffron/20 shadow-md group">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1583821017783-4333717df070?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/171C26/F0CB75?text=Golden+Temple';" alt="Sri Harmandir Sahib" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-4">
+              <span class="text-xs font-bold text-saffron-dark uppercase">3–5 Mins Walk</span>
+              <h3 class="font-serif text-xl font-bold text-obsidian mt-0.5">Sri Harmandir Sahib</h3>
+              <p class="text-xs text-slateMuted mt-1">Effortless walking access for morning & night darshan.</p>
+            </div>
+          </div>
+
+          <div class="reveal delay-100 bg-white rounded-2xl overflow-hidden border border-saffron/20 shadow-md group">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/171C26/F0CB75?text=Jallianwala+Bagh';" alt="Jallianwala Bagh" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-4">
+              <span class="text-xs font-bold text-saffron-dark uppercase">5 Mins Walk</span>
+              <h3 class="font-serif text-xl font-bold text-obsidian mt-0.5">Jallianwala Bagh</h3>
+              <p class="text-xs text-slateMuted mt-1">Historic national memorial & evening light show.</p>
+            </div>
+          </div>
+
+          <div class="reveal delay-200 bg-white rounded-2xl overflow-hidden border border-saffron/20 shadow-md group">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/171C26/F0CB75?text=Heritage+Street';" alt="Heritage Street" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-4">
+              <span class="text-xs font-bold text-saffron-dark uppercase">4 Mins Walk</span>
+              <h3 class="font-serif text-xl font-bold text-obsidian mt-0.5">Heritage Street & Food</h3>
+              <p class="text-xs text-slateMuted mt-1">Famous kulchas, lassi, jalebis & phulkari bazaars.</p>
+            </div>
+          </div>
+
+          <div class="reveal delay-300 bg-white rounded-2xl overflow-hidden border border-saffron/20 shadow-md group">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/171C26/F0CB75?text=Wagah+Border';" alt="Partition Museum and Wagah Border" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-4">
+              <span class="text-xs font-bold text-saffron-dark uppercase">Cab Desk Ready</span>
+              <h3 class="font-serif text-xl font-bold text-obsidian mt-0.5">Partition Museum & Wagah</h3>
+              <p class="text-xs text-slateMuted mt-1">Town Hall museum nearby & daily Wagah Border tours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive FAQ Accordion -->
+      <div class="max-w-3xl mx-auto">
+        <div class="reveal text-center mb-8">
+          <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-2">Traveller Questions</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-3 reveal">
+          <div class="faq-card bg-white rounded-2xl border border-saffron/20 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-obsidian">
+              <span>How far is Guru Kirpa Guest House from the Golden Temple?</span>
+              <span class="faq-plus text-saffron-dark text-2xl font-light transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-body px-6 text-sm text-slateMuted">
+              <p class="pb-4">We are located right at Chowk Prag Dass—just a 3 to 5 minute pleasant walk to Sri Harmandir Sahib, making early morning and late night darshan very easy.</p>
+            </div>
+          </div>
+
+          <div class="faq-card bg-white rounded-2xl border border-saffron/20 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-obsidian">
+              <span>Can we book a room directly on WhatsApp without advance portal fees?</span>
+              <span class="faq-plus text-saffron-dark text-2xl font-light transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-body px-6 text-sm text-slateMuted">
+              <p class="pb-4">Yes! Use our Book Now page to send your dates and room preference straight to our official WhatsApp (099144 17600) for direct, commission-free booking.</p>
+            </div>
+          </div>
+
+          <div class="faq-card bg-white rounded-2xl border border-saffron/20 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-obsidian">
+              <span>Do you arrange cabs for Wagah Border and Amritsar Railway Station?</span>
+              <span class="faq-plus text-saffron-dark text-2xl font-light transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-body px-6 text-sm text-slateMuted">
+              <p class="pb-4">Yes, our 24x7 front desk arranges reliable taxis for Attari-Wagah Border Retreat Ceremony, Sri Guru Ram Dass Jee Airport, and Amritsar Junction.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PAGE 5: GUEST REVIEWS (4.4 ★ • 782 GOOGLE REVIEWS)
+  ====================================================================== -->
+  <section id="page-reviews" class="page-section py-14 md:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="reveal text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">Verified Guest Love</span>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-obsidian mb-3">4.4 ★ Across 782 Google Reviews</h1>
+        <p class="text-slateMuted text-sm sm:text-base">Real experiences shared by families, pilgrims, and travellers who stayed at Guru Kirpa Guest House.</p>
+      </div>
+
+      <!-- Rating Overview Dashboard Card -->
+      <div class="reveal bg-obsidian text-ivory rounded-3xl p-7 sm:p-10 border border-saffron/30 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-14">
+        <div class="lg:col-span-4 text-center lg:text-left lg:border-r border-white/10 lg:pr-8">
+          <span class="text-xs uppercase tracking-widest text-saffron-light font-bold">Google Hotel Rating</span>
+          <div class="font-serif text-6xl sm:text-7xl font-bold text-white my-2">4.4</div>
+          <div class="text-saffron-light text-2xl tracking-wider mb-2">★★★★☆</div>
+          <p class="text-sm text-ivory/75">Based on <strong class="text-white">782 Google Reviews</strong></p>
+        </div>
+
+        <!-- Animated Category Breakdown Bars -->
+        <div class="lg:col-span-8 space-y-4">
+          <div>
+            <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+              <span class="font-medium text-ivory/90">Location (Near Golden Temple)</span>
+              <strong class="text-saffron-light">4.8 / 5</strong>
+            </div>
+            <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+              <div class="rating-bar-fill h-full bg-gradient-to-r from-saffron to-saffron-light rounded-full" data-width="96%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+              <span class="font-medium text-ivory/90">Hospitality & Staff Behaviour</span>
+              <strong class="text-saffron-light">4.6 / 5</strong>
+            </div>
+            <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+              <div class="rating-bar-fill h-full bg-gradient-to-r from-saffron to-saffron-light rounded-full" data-width="92%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+              <span class="font-medium text-ivory/90">Cleanliness & Room Comfort</span>
+              <strong class="text-saffron-light">4.4 / 5</strong>
+            </div>
+            <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+              <div class="rating-bar-fill h-full bg-gradient-to-r from-saffron to-saffron-light rounded-full" data-width="88%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+              <span class="font-medium text-ivory/90">Value for Money</span>
+              <strong class="text-saffron-light">4.5 / 5</strong>
+            </div>
+            <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+              <div class="rating-bar-fill h-full bg-gradient-to-r from-saffron to-saffron-light rounded-full" data-width="90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="reveal bg-white p-7 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-saffron text-base">★★★★★</span>
+            <span class="text-[11px] font-semibold bg-alabaster text-obsidian px-2.5 py-1 rounded-full">Google Review</span>
+          </div>
+          <p class="text-sm text-slateMuted leading-relaxed mb-5">"Very neat and clean rooms at Chowk Prag Dass. Golden Temple is just a few minutes walk away so we could easily go for 4 AM darshan with our parents. Highly recommended!"</p>
+          <div class="border-t border-saffron/15 pt-4">
+            <strong class="block text-sm text-obsidian">Manpreet Singh Gill</strong>
+            <span class="text-xs text-slateMuted">Family Stay • Chandigarh</span>
+          </div>
+        </div>
+
+        <div class="reveal delay-100 bg-white p-7 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-saffron text-base">★★★★★</span>
+            <span class="text-[11px] font-semibold bg-alabaster text-obsidian px-2.5 py-1 rounded-full">Google Review</span>
+          </div>
+          <p class="text-sm text-slateMuted leading-relaxed mb-5">"Polite staff, quick check-in, and very pocket-friendly rates compared to other hotels near Harmandir Sahib. AC and hot water worked great. Will definitely stay again."</p>
+          <div class="border-t border-saffron/15 pt-4">
+            <strong class="block text-sm text-obsidian">Ananya Sharma</strong>
+            <span class="text-xs text-slateMuted">Couple Stay • New Delhi</span>
+          </div>
+        </div>
+
+        <div class="reveal delay-200 bg-white p-7 rounded-2xl border border-saffron/20 shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-saffron text-base">★★★★☆</span>
+            <span class="text-[11px] font-semibold bg-alabaster text-obsidian px-2.5 py-1 rounded-full">Google Review</span>
+          </div>
+          <p class="text-sm text-slateMuted leading-relaxed mb-5">"We booked the Family Quad Suite via WhatsApp and everything was ready when our train arrived. They also arranged a comfortable cab for Wagah Border. Wonderful experience."</p>
+          <div class="border-t border-saffron/15 pt-4">
+            <strong class="block text-sm text-obsidian">Rajesh & Neha Verma</strong>
+            <span class="text-xs text-slateMuted">Group Stay • Jaipur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal text-center mt-12">
+        <button onclick="navigateTo('book')" class="bg-gradient-to-r from-saffron to-saffron-dark text-white font-semibold px-8 py-3.5 rounded-full shadow-lg hover:-translate-y-0.5 transition-all">
+          Experience Our Hospitality — Book Now →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PAGE 6: BOOK NOW (ONLINE WHATSAPP ROOM BOOKING)
+  ====================================================================== -->
+  <section id="page-book" class="page-section py-14 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="reveal text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block text-saffron-dark bg-saffron/15 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">Direct WhatsApp Reservation</span>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-obsidian mb-3">Book Your Room Instantly</h1>
+        <p class="text-slateMuted text-sm sm:text-base">Fill in your dates and room choice below. Your complete formatted booking order will automatically open on our official WhatsApp (<strong>099144 17600</strong>).</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Booking Form -->
+        <div class="lg:col-span-7 reveal bg-white rounded-3xl p-6 sm:p-9 border border-saffron/25 shadow-xl shadow-obsidian/5">
+          <form id="bookingForm" onsubmit="sendWhatsAppBooking(event)" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="guestName" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Full Name *</label>
+                <input type="text" id="guestName" required placeholder="e.g., Simranjit Singh" class="w-full px-4 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron" />
+              </div>
+
+              <div>
+                <label for="guestPhone" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Mobile / WhatsApp Number *</label>
+                <input type="tel" id="guestPhone" required placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron" />
+              </div>
+
+              <div>
+                <label for="checkIn" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Check-in Date *</label>
+                <input type="date" id="checkIn" required onchange="updateBookingSummary()" class="w-full px-4 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron" />
+              </div>
+
+              <div>
+                <label for="checkOut" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Check-out Date *</label>
+                <input type="date" id="checkOut" required onchange="updateBookingSummary()" class="w-full px-4 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron" />
+              </div>
+
+              <div>
+                <label for="roomType" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Select Room *</label>
+                <select id="roomType" onchange="updateBookingSummary()" class="w-full px-4 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron">
+                  <option value="Deluxe AC Room" data-price="1299" data-img="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=80">Deluxe AC Room — ₹1,299/night</option>
+                  <option value="Super Deluxe Heritage" data-price="1799" data-img="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80" selected>Super Deluxe Heritage — ₹1,799/night</option>
+                  <option value="Family Quad Suite" data-price="2499" data-img="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=80">Family Quad Suite — ₹2,499/night</option>
+                  <option value="Royal Family & Group Suite" data-price="3199" data-img="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80">Royal Family & Group Suite — ₹3,199/night</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label for="roomCount" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Rooms</label>
+                  <select id="roomCount" onchange="updateBookingSummary()" class="w-full px-3 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron">
+                    <option value="1" selected>1 Room</option>
+                    <option value="2">2 Rooms</option>
+                    <option value="3">3 Rooms</option>
+                    <option value="4">4 Rooms</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="guests" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Guests</label>
+                  <select id="guests" onchange="updateBookingSummary()" class="w-full px-3 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron">
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="2 Guests" selected>2 Guests</option>
+                    <option value="3 Guests">3 Guests</option>
+                    <option value="4 Guests">4 Guests</option>
+                    <option value="5+ Guests (Family Group)">5+ Guests</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Optional Travel & Stay Add-ons -->
+            <div class="pt-1">
+              <span class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-2.5">Optional Add-Ons</span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <label class="flex items-start gap-2.5 p-3 rounded-xl border border-saffron/20 bg-ivory cursor-pointer hover:border-saffron transition-colors">
+                  <input type="checkbox" id="addonPickup" value="499" onchange="updateBookingSummary()" class="mt-0.5 w-4 h-4 accent-saffron" />
+                  <div class="text-xs">
+                    <strong class="block text-obsidian">Station / Airport Pickup</strong>
+                    <span class="text-slateMuted">+ ₹499</span>
+                  </div>
+                </label>
+
+                <label class="flex items-start gap-2.5 p-3 rounded-xl border border-saffron/20 bg-ivory cursor-pointer hover:border-saffron transition-colors">
+                  <input type="checkbox" id="addonEarly" value="399" onchange="updateBookingSummary()" class="mt-0.5 w-4 h-4 accent-saffron" />
+                  <div class="text-xs">
+                    <strong class="block text-obsidian">Early Check-in</strong>
+                    <span class="text-slateMuted">+ ₹399</span>
+                  </div>
+                </label>
+
+                <label class="flex items-start gap-2.5 p-3 rounded-xl border border-saffron/20 bg-ivory cursor-pointer hover:border-saffron transition-colors">
+                  <input type="checkbox" id="addonWagah" value="1199" onchange="updateBookingSummary()" class="mt-0.5 w-4 h-4 accent-saffron" />
+                  <div class="text-xs">
+                    <strong class="block text-obsidian">Wagah Border Cab</strong>
+                    <span class="text-slateMuted">+ ₹1,199</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label for="notes" class="block text-xs font-bold uppercase tracking-wider text-obsidian mb-1.5">Arrival Time / Special Request (Optional)</label>
+              <textarea id="notes" rows="3" placeholder="e.g., Arriving at 6:30 AM, ground floor preference for senior citizens, extra mattress..." class="w-full px-4 py-3 rounded-xl border border-saffron/25 bg-ivory text-ink text-sm focus:outline-none focus:border-saffron"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold py-4 rounded-xl shadow-lg shadow-[#25D366]/30 flex items-center justify-center gap-2 text-base transition-all hover:-translate-y-0.5">
+              💬 Confirm Room on WhatsApp (099144 17600)
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Live Sticky Booking Summary Card -->
+        <div class="lg:col-span-5 reveal delay-100 lg:sticky lg:top-24">
+          <div class="bg-obsidian text-ivory rounded-3xl overflow-hidden border border-saffron/30 shadow-2xl">
+            <div class="relative h-48">
+              <img
+                id="summaryImg"
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x400/171C26/F0CB75?text=Selected+Room';"
+                alt="Selected Room Preview"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/35 to-transparent"></div>
+              <div class="absolute bottom-4 left-5 right-5">
+                <span class="text-[11px] uppercase tracking-widest text-saffron-light font-bold">Your Selected Stay</span>
+                <h3 id="summaryRoomName" class="font-serif text-2xl font-bold text-white">Super Deluxe Heritage</h3>
+              </div>
+            </div>
+
+            <div class="p-6 space-y-4 text-sm">
+              <div class="flex justify-between text-ivory/80 border-b border-white/10 pb-3">
+                <span>Duration & Rooms</span>
+                <strong id="summaryNights" class="text-white">1 Night × 1 Room</strong>
+              </div>
+              <div class="flex justify-between text-ivory/80 border-b border-white/10 pb-3">
+                <span>Room Tariff</span>
+                <strong id="summaryRoomCost" class="text-white">₹1,799</strong>
+              </div>
+              <div id="summaryAddonsRow" class="hidden flex justify-between text-ivory/80 border-b border-white/10 pb-3">
+                <span>Optional Add-ons</span>
+                <strong id="summaryAddonsCost" class="text-saffron-light">₹0</strong>
+              </div>
+              <div class="flex justify-between items-center pt-1">
+                <span class="text-base font-semibold text-saffron-light">Estimated Total</span>
+                <strong id="summaryTotal" class="font-serif text-3xl font-bold text-saffron-light">₹1,799</strong>
+              </div>
+
+              <div class="bg-white/5 border border-saffron/20 rounded-xl p-4 text-xs text-ivory/75 space-y-1.5 mt-4">
+                <p>✅ Zero third-party commission — direct hotel tariff</p>
+                <p>✅ Instant reply on WhatsApp: <strong>099144 17600</strong></p>
+                <p>✅ 4.4 ★ Rated by 782+ guests on Google</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FULLSCREEN LIGHTBOX MODAL ==================== -->
+  <div id="lightboxModal" onclick="closeLightbox()" class="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-md hidden items-center justify-center p-4">
+    <button onclick="closeLightbox()" class="absolute top-6 right-6 w-12 h-12 rounded-full border border-white/30 text-white text-2xl flex items-center justify-center hover:bg-white/10" aria-label="Close Lightbox">
+      &times;
+    </button>
+    <div class="max-w-4xl w-full text-center" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="Full View" class="w-full max-h-[78vh] object-contain rounded-2xl shadow-2xl mx-auto" />
+      <p id="lightboxCaption" class="font-serif text-2xl text-saffron-light mt-4"></p>
+    </div>
+  </div>
+
+  <!-- ==================== CUSTOM TOAST MESSAGE (NO ALERT) ==================== -->
+  <div id="toastMsg" class="fixed bottom-24 md:bottom-8 right-5 z-50 bg-obsidian text-saffron-light border border-saffron/40 px-5 py-3 rounded-xl shadow-2xl text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
+    Notification
+  </div>
+
+  <!-- ==================== LUXURY FOOTER ==================== -->
+  <footer class="bg-obsidian text-ivory/80 pt-16 pb-8 border-t border-saffron/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-charcoal to-saffron-dark border border-saffron/40 text-saffron-light flex items-center justify-center font-serif text-lg font-bold">GK</div>
+            <h3 class="font-serif text-2xl font-bold text-saffron-light">Guru Kirpa Guest House</h3>
+          </div>
+          <p class="text-sm leading-relaxed text-ivory/70 mb-3">
+            A trusted 4.4 ★ rated hotel (782 Google reviews) at Chowk Prag Dass, near Golden Temple, Amritsar. Clean AC rooms, warm hospitality, and direct WhatsApp booking.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-serif text-2xl font-bold text-saffron-light mb-4">Explore 6 Pages</h3>
+          <ul class="grid grid-cols-2 gap-y-2.5 text-sm">
+            <li><button onclick="navigateTo('home')" class="hover:text-saffron-light transition-colors">Home</button></li>
+            <li><button onclick="navigateTo('rooms')" class="hover:text-saffron-light transition-colors">Rooms & Suites</button></li>
+            <li><button onclick="navigateTo('gallery')" class="hover:text-saffron-light transition-colors">Gallery & Amenities</button></li>
+            <li><button onclick="navigateTo('location')" class="hover:text-saffron-light transition-colors">Location & Map</button></li>
+            <li><button onclick="navigateTo('reviews')" class="hover:text-saffron-light transition-colors">Reviews (4.4★)</button></li>
+            <li><button onclick="navigateTo('book')" class="hover:text-saffron-light transition-colors">Book on WhatsApp</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-serif text-2xl font-bold text-saffron-light mb-4">Contact Desk</h3>
+          <p class="text-sm mb-2.5">📍 Chowk Prag Dass, near Golden Temple, Amritsar, PB</p>
+          <p class="text-sm mb-2.5">📞 <a href="tel:+919914417600" class="text-saffron-light font-semibold hover:underline">099144 17600</a></p>
+          <p class="text-sm flex items-center gap-2"><span class="pulse-dot w-2 h-2 rounded-full bg-[#25D366]"></span> 24x7 Reception & WhatsApp Booking</p>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-ivory/50">
+        © 2026 Guru Kirpa Guest House, Amritsar. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== STICKY MOBILE ACTION BAR ==================== -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-saffron/25 p-2.5 flex gap-2.5 shadow-[0_-6px_20px_rgba(0,0,0,0.1)]">
+    <a href="tel:+919914417600" class="flex-1 bg-alabaster text-obsidian font-bold text-sm py-3 rounded-xl text-center">
+      📞 Call 099144 17600
+    </a>
+    <button onclick="navigateTo('book')" class="flex-1 bg-gradient-to-r from-saffron to-saffron-dark text-white font-bold text-sm py-3 rounded-xl text-center shadow-md shadow-saffron/25">
+      💬 Book Room
+    </button>
+  </div>
+
+  <!-- ==================== JAVASCRIPT MOTION & BOOKING ENGINE ==================== -->
+  <script>
+    // 1. Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('scrollProgress').style.width = progress + '%';
+    }, { passive: true });
+
+    // 2. 6-Page SPA Navigation
+    function navigateTo(pageId) {
+      document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+      const target = document.getElementById('page-' + pageId);
+      if (target) target.classList.add('active');
+
+      // Update Desktop Nav Active State
+      document.querySelectorAll('[data-nav]').forEach(btn => {
+        const isCurrent = btn.getAttribute('data-nav') === pageId;
+        if (btn.getAttribute('data-nav') !== 'book') {
+          btn.classList.toggle('active', isCurrent);
+          btn.classList.toggle('text-saffron-dark', isCurrent);
+          btn.classList.toggle('font-semibold', isCurrent);
+        }
+      });
+
+      // Update Mobile Nav Active State
+      document.querySelectorAll('[data-mnav]').forEach(btn => {
+        const isCurrent = btn.getAttribute('data-mnav') === pageId;
+        if (btn.getAttribute('data-mnav') !== 'book') {
+          btn.classList.toggle('text-saffron-light', isCurrent);
+          btn.classList.toggle('text-ivory', !isCurrent);
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => {
+        initRevealObserver();
+        if (pageId === 'home') animateCounters();
+        if (pageId === 'reviews') animateRatingBars();
+      }, 70);
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const isOpen = menu.classList.contains('opacity-100');
+      menu.classList.toggle('opacity-100', !isOpen);
+      menu.classList.toggle('pointer-events-auto', !isOpen);
+      menu.classList.toggle('opacity-0', isOpen);
+      menu.classList.toggle('pointer-events-none', isOpen);
+    }
+
+    function mobileNav(pageId) {
+      toggleMobileMenu();
+      navigateTo(pageId);
+    }
+
+    // 3. GPU-Accelerated Scroll-Reveal Observer
+    let revealObserver;
+    function initRevealObserver() {
+      if (revealObserver) revealObserver.disconnect();
+      const selector = '.page-section.active .reveal, .page-section.active .reveal-left, .page-section.active .reveal-right, .page-section.active .reveal-scale';
+      const elements = document.querySelectorAll(selector);
+
+      revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      elements.forEach(el => {
+        el.classList.remove('visible');
+        revealObserver.observe(el);
+      });
+    }
+
+    // 4. Smooth Animated Counter (782+ Reviews)
+    function animateCounters() {
+      document.querySelectorAll('.counter').forEach(el => {
+        const target = Number(el.dataset.target) || 782;
+        let current = 0;
+        const step = Math.ceil(target / 35);
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            el.textContent = target;
+            clearInterval(timer);
+          } else {
+            el.textContent = current;
+          }
+        }, 24);
+      });
+    }
+
+    // 5. Animate Google Rating Progress Bars on Reviews Page
+    function animateRatingBars() {
+      document.querySelectorAll('.rating-bar-fill').forEach(bar => {
+        bar.style.width = '0%';
+        setTimeout(() => {
+          bar.style.width = bar.dataset.width;
+        }, 120);
+      });
+    }
+
+    // 6. Floating Quick-Booking Bar -> Transfer to Booking Page
+    function carryQuickBooking(e) {
+      e.preventDefault();
+      document.getElementById('checkIn').value = document.getElementById('qbCheckIn').value;
+      document.getElementById('checkOut').value = document.getElementById('qbCheckOut').value;
+      document.getElementById('guests').value = document.getElementById('qbGuests').value;
+      updateBookingSummary();
+      navigateTo('book');
+    }
+
+    // 7. Room Category Filter
+    function filterRooms(category, btnEl) {
+      document.querySelectorAll('.room-filter-btn').forEach(b => {
+        b.className = 'room-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all';
+      });
+      btnEl.className = 'room-filter-btn bg-obsidian text-saffron-light font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow transition-all';
+
+      document.querySelectorAll('.room-item').forEach(card => {
+        const cats = card.getAttribute('data-category');
+        card.style.display = (category === 'all' || cats.includes(category)) ? 'flex' : 'none';
+      });
+    }
+
+    // 8. Gallery Filter
+    function filterGallery(category, btnEl) {
+      document.querySelectorAll('.gal-filter-btn').forEach(b => {
+        b.className = 'gal-filter-btn bg-white text-ink border border-saffron/25 hover:border-saffron font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full';
+      });
+      btnEl.className = 'gal-filter-btn bg-obsidian text-saffron-light font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow';
+
+      document.querySelectorAll('.gal-item').forEach(item => {
+        const cats = item.getAttribute('data-gcat');
+        item.style.display = (category === 'all' || cats.includes(category)) ? 'block' : 'none';
+      });
+    }
+
+    // 9. Lightbox Modal
+    function openLightbox(src, caption) {
+      const modal = document.getElementById('lightboxModal');
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // 10. FAQ Accordion
+    function toggleFaq(btn) {
+      const card = btn.parentElement;
+      const isOpen = card.classList.contains('open');
+      document.querySelectorAll('.faq-card').forEach(c => c.classList.remove('open'));
+      if (!isOpen) card.classList.add('open');
+    }
+
+    // 11. Custom Toast Helper (Replaces alert)
+    let toastTimer;
+    function showToast(text) {
+      const toast = document.getElementById('toastMsg');
+      toast.textContent = text;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3000);
+    }
+
+    // Copy Address Using Safe execCommand Fallback
+    function copyAddress() {
+      const addr = 'Guru Kirpa Guest House, Chowk Prag Dass, near Golden Temple, Amritsar, PB | Phone: 099144 17600';
+      const temp = document.createElement('textarea');
+      temp.value = addr;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast('📍 Address copied to clipboard!');
+      } catch (err) {
+        showToast('Address: Chowk Prag Dass, Near Golden Temple, Amritsar');
+      }
+      document.body.removeChild(temp);
+    }
+
+    // 12. Pre-select Room & Go to Booking Page
+    function selectRoomAndBook(roomName) {
+      const select = document.getElementById('roomType');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === roomName) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      updateBookingSummary();
+      navigateTo('book');
+    }
+
+    // 13. Default Dates & Live Luxury Booking Calculator
+    function setDefaultDates() {
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const fmt = d => d.toISOString().split('T')[0];
+
+      ['qbCheckIn', 'checkIn'].forEach(id => {
+        const el = document.getElementById(id);
+        el.min = fmt(today);
+        el.value = fmt(today);
+      });
+      ['qbCheckOut', 'checkOut'].forEach(id => {
+        const el = document.getElementById(id);
+        el.min = fmt(tomorrow);
+        el.value = fmt(tomorrow);
+      });
+      updateBookingSummary();
+    }
+
+    function updateBookingSummary() {
+      const checkIn = new Date(document.getElementById('checkIn').value);
+      const checkOut = new Date(document.getElementById('checkOut').value);
+      const roomSelect = document.getElementById('roomType');
+      const selectedOpt = roomSelect.options[roomSelect.selectedIndex];
+
+      const roomName = selectedOpt.value;
+      const pricePerNight = Number(selectedOpt.dataset.price) || 1799;
+      const roomImg = selectedOpt.dataset.img;
+      const roomCount = Number(document.getElementById('roomCount').value) || 1;
+
+      let nights = Math.round((checkOut - checkIn) / (1000 * 60 * 60 * 24));
+      if (isNaN(nights) || nights < 1) nights = 1;
+
+      const roomCost = nights * pricePerNight * roomCount;
+
+      let addonsCost = 0;
+      if (document.getElementById('addonPickup').checked) addonsCost += 499;
+      if (document.getElementById('addonEarly').checked) addonsCost += 399;
+      if (document.getElementById('addonWagah').checked) addonsCost += 1199;
+
+      const grandTotal = roomCost + addonsCost;
+
+      document.getElementById('summaryImg').src = roomImg;
+      document.getElementById('summaryRoomName').textContent = roomName;
+      document.getElementById('summaryNights').textContent =
+        `${nights} Night${nights > 1 ? 's' : ''} × ${roomCount} Room${roomCount > 1 ? 's' : ''}`;
+      document.getElementById('summaryRoomCost').textContent = `₹${roomCost.toLocaleString('en-IN')}`;
+
+      const addonsRow = document.getElementById('summaryAddonsRow');
+      if (addonsCost > 0) {
+        addonsRow.classList.remove('hidden');
+        document.getElementById('summaryAddonsCost').textContent = `₹${addonsCost.toLocaleString('en-IN')}`;
+      } else {
+        addonsRow.classList.add('hidden');
+      }
+
+      document.getElementById('summaryTotal').textContent = `₹${grandTotal.toLocaleString('en-IN')}`;
+    }
+
+    // 14. Automatic WhatsApp Booking Order to 099144 17600
+    function sendWhatsAppBooking(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('guestName').value.trim();
+      const phone = document.getElementById('guestPhone').value.trim();
+      const checkIn = document.getElementById('checkIn').value;
+      const checkOut = document.getElementById('checkOut').value;
+      const room = document.getElementById('roomType').value;
+      const roomCount = document.getElementById('roomCount').value;
+      const guests = document.getElementById('guests').value;
+      const notes = document.getElementById('notes').value.trim() || 'None';
+      const total = document.getElementById('summaryTotal').textContent;
+
+      const addons = [];
+      if (document.getElementById('addonPickup').checked) addons.push('Station/Airport Pickup (₹499)');
+      if (document.getElementById('addonEarly').checked) addons.push('Early Check-in (₹399)');
+      if (document.getElementById('addonWagah').checked) addons.push('Wagah Border Cab (₹1,199)');
+      const addonsText = addons.length ? addons.join(', ') : 'None';
+
+      const message =
+        `Namaste Guru Kirpa Guest House! 🙏%0A` +
+        `New Room Booking Request:%0A%0A` +
+        `👤 *Guest Name:* ${encodeURIComponent(name)}%0A` +
+        `📞 *Phone:* ${encodeURIComponent(phone)}%0A` +
+        `🛏️ *Room:* ${encodeURIComponent(room)} (${roomCount} Room${roomCount > 1 ? 's' : ''})%0A` +
+        `📅 *Check-in:* ${encodeURIComponent(checkIn)}%0A` +
+        `📅 *Check-out:* ${encodeURIComponent(checkOut)}%0A` +
+        `👨‍👩‍👧‍👦 *Guests:* ${encodeURIComponent(guests)}%0A` +
+        `✨ *Add-ons:* ${encodeURIComponent(addonsText)}%0A` +
+        `💰 *Estimated Total:* ${encodeURIComponent(total)}%0A` +
+        `📝 *Special Request:* ${encodeURIComponent(notes)}%0A%0A` +
+        `Please confirm room availability.`;
+
+      showToast('💬 Opening WhatsApp with your booking details...');
+      window.open(`https://wa.me/919914417600?text=${message}`, '_blank');
+    }
+
+    // Initialize Everything on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      setDefaultDates();
+      initRevealObserver();
+      animateCounters();
+    });
+  </script>
+</body>
+</html>
